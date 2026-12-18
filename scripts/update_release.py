@@ -10,12 +10,12 @@ import re
 import sys
 import urllib.request
 
-API = "https://api.github.com/repos/skinger17/headroom/releases/latest"
+API = "https://api.github.com/repos/sameerkinger/headroom/releases/latest"
 START, END = "<!-- RELEASE:START -->", "<!-- RELEASE:END -->"
 
 
 def latest():
-    headers = {"Accept": "application/vnd.github+json", "User-Agent": "skinger17-profile-readme"}
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "sameerkinger-profile-readme"}
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     with urllib.request.urlopen(urllib.request.Request(API, headers=headers), timeout=20) as resp:
@@ -25,7 +25,7 @@ def latest():
 def line(rel):
     tag = re.sub(r"[^\w.\-]", "", rel.get("tag_name", ""))
     url = rel.get("html_url", "")
-    if not tag or not url.startswith("https://github.com/skinger17/headroom/releases/"):
+    if not tag or not url.startswith("https://github.com/sameerkinger/headroom/releases/"):
         return None
     when = dt.datetime.fromisoformat(rel["published_at"].replace("Z", "+00:00"))
     return f"Latest Headroom release: [{tag}]({url}), {when.day} {when:%b %Y}."

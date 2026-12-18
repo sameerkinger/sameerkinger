@@ -32,7 +32,7 @@ LAYOUTS = {
 
 
 def fetch_question():
-    req = urllib.request.Request(SITE, headers={"User-Agent": "skinger17-profile-readme"})
+    req = urllib.request.Request(SITE, headers={"User-Agent": "sameerkinger-profile-readme"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         page = resp.read().decode("utf-8", "replace")
     m = re.search(r'class="lp-sticker"[^>]*>.{0,400}?<em>(.*?)</em>', page, re.S)

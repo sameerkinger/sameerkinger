@@ -17,7 +17,7 @@ START, END = "<!-- POSTS:START -->", "<!-- POSTS:END -->"
 
 
 def fetch_items():
-    req = urllib.request.Request(FEED, headers={"User-Agent": "skinger17-profile-readme"})
+    req = urllib.request.Request(FEED, headers={"User-Agent": "sameerkinger-profile-readme"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         root = ET.fromstring(resp.read())
     for item in root.iter("item"):

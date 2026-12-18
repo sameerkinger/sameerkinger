@@ -18,7 +18,7 @@ def clean(s):
 
 
 def desk():
-    req = urllib.request.Request(PAGE, headers={"User-Agent": "skinger17-profile-readme"})
+    req = urllib.request.Request(PAGE, headers={"User-Agent": "sameerkinger-profile-readme"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         page = resp.read().decode("utf-8", "replace")
     t = re.search(r'class="lsh-desktitle">(.*?)</span>', page, re.S)
