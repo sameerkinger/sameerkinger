@@ -41,11 +41,11 @@ Reading now: *The Checklist Manifesto* by Atul Gawande, from [The Shelf](https:/
 Latest writing:
 
 <!-- POSTS:START -->
+- [Who do you actually want on your team?](https://sameerkinger.com/lead-loud/team-you-want-to-work-with/?utm_source=github&utm_medium=social&utm_campaign=profile) · 18 Dec 2026
 - [Writing in public taught me what to keep to myself](https://sameerkinger.com/think-different/writing-in-public-what-to-keep/?utm_source=github&utm_medium=social&utm_campaign=profile) · 16 Dec 2026
 - [Managing former peers: leading people who used to be your friends](https://sameerkinger.com/lead-loud/managing-former-peers/?utm_source=github&utm_medium=social&utm_campaign=profile) · 14 Dec 2026
 - [How to run one-on-ones your team actually wants](https://sameerkinger.com/lead-loud/how-to-run-one-on-one-meetings/?utm_source=github&utm_medium=social&utm_campaign=profile) · 5 Dec 2026
 - [Sunday is for building](https://sameerkinger.com/think-different/sunday-is-for-building/?utm_source=github&utm_medium=social&utm_campaign=profile) · 2 Dec 2026
-- [How to give feedback without crushing motivation](https://sameerkinger.com/lead-loud/how-to-give-feedback-without-crushing-motivation/?utm_source=github&utm_medium=social&utm_campaign=profile) · 28 Nov 2026
 <!-- POSTS:END -->
 
 A new question goes out [every Sunday](https://sameerkinger.com/loud-letter/?utm_source=github&utm_medium=social&utm_campaign=profile).
