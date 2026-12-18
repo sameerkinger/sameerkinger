@@ -23,13 +23,13 @@ Weekdays I lead teams. Weekends I open a terminal, make a coffee and build small
 
 ### On the workbench
 
-<a href="https://github.com/skinger17/headroom"><img src="assets/card-headroom.svg" width="49%" alt="Headroom: sprint capacity and stand-ups for Scrum teams, in one offline HTML file. Open source."></a>
+<a href="https://github.com/sameerkinger/headroom"><img src="assets/card-headroom.svg" width="49%" alt="Headroom: sprint capacity and stand-ups for Scrum teams, in one offline HTML file. Open source."></a>
 <a href="https://sameerkinger.com/?utm_source=github&utm_medium=social&utm_campaign=profile"><img src="assets/card-site.svg" width="49%" alt="sameerkinger.com: where I write about leading people. Runs on Loud Paper, a theme I keep refactoring."></a>
 <a href="https://sameerkinger.com/the-daily-brew-cafe/?utm_source=github&utm_medium=social&utm_campaign=profile"><img src="assets/card-cafe.svg" width="49%" alt="The Daily Brew Cafe: a coffee blog today, a little café tomorrow."></a>
 <a href="https://sameerkinger.com/wanderer-canvas/?utm_source=github&utm_medium=social&utm_campaign=profile"><img src="assets/card-canvas.svg" width="49%" alt="Wanderer Canvas: a slow-travel journal of long stories, practical guides and small moments."></a>
 
 <!-- RELEASE:START -->
-Latest Headroom release: [v2.20.5](https://github.com/skinger17/headroom/releases/tag/v2.20.5), 8 Dec 2026.
+Latest Headroom release: [v2.20.5](https://github.com/sameerkinger/headroom/releases/tag/v2.20.5), 8 Dec 2026.
 <!-- RELEASE:END -->
 
 ### Curiosity log
