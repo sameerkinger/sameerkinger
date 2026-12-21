@@ -8,7 +8,7 @@
 <a href="https://sameerkinger.com/loud-letter/?utm_source=github&utm_medium=social&utm_campaign=profile#join">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
-    <img src="assets/hero.svg" width="100%" alt="Sameer Kinger. Lead with curiosity. This week's Loud Letter question: When did something you built last not work, and what did you try differently the next morning?">
+    <img src="assets/hero.svg" width="100%" alt="Sameer Kinger. Lead with curiosity. This week's Loud Letter question: Who would you want next to you when something critical breaks, and why them?">
   </picture>
 </a>
 
