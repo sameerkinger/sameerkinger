@@ -29,7 +29,7 @@ Weekdays I lead teams. Weekends I open a terminal, make a coffee and build small
 <a href="https://sameerkinger.com/wanderer-canvas/?utm_source=github&utm_medium=social&utm_campaign=profile"><img src="assets/card-canvas.svg" width="49%" alt="Wanderer Canvas: a slow-travel journal of long stories, practical guides and small moments."></a>
 
 <!-- RELEASE:START -->
-Latest Headroom release: [v2.20.5](https://github.com/sameerkinger/headroom/releases/tag/v2.20.5), 8 Dec 2026.
+Latest Headroom release: [v2.20.6](https://github.com/sameerkinger/headroom/releases/tag/v2.20.6), 23 Dec 2026.
 <!-- RELEASE:END -->
 
 ### Curiosity log
@@ -41,11 +41,11 @@ Reading now: *The Checklist Manifesto* by Atul Gawande, from [The Shelf](https:/
 Latest writing:
 
 <!-- POSTS:START -->
+- [How to learn a new skill in 20 minutes a day](https://sameerkinger.com/stay-curious/learn-new-skill-20-minutes-a-day/?utm_source=github&utm_medium=social&utm_campaign=profile) · 23 Dec 2026
 - [The restaurant test: what a meal can tell you about someone you might hire](https://sameerkinger.com/lead-loud/restaurant-test-hiring/?utm_source=github&utm_medium=social&utm_campaign=profile) · 19 Dec 2026
 - [Who do you actually want on your team?](https://sameerkinger.com/lead-loud/team-you-want-to-work-with/?utm_source=github&utm_medium=social&utm_campaign=profile) · 18 Dec 2026
 - [Writing in public taught me what to keep to myself](https://sameerkinger.com/think-different/writing-in-public-what-to-keep/?utm_source=github&utm_medium=social&utm_campaign=profile) · 16 Dec 2026
 - [Managing former peers: leading people who used to be your friends](https://sameerkinger.com/lead-loud/managing-former-peers/?utm_source=github&utm_medium=social&utm_campaign=profile) · 14 Dec 2026
-- [How to run one-on-ones your team actually wants](https://sameerkinger.com/lead-loud/how-to-run-one-on-one-meetings/?utm_source=github&utm_medium=social&utm_campaign=profile) · 5 Dec 2026
 <!-- POSTS:END -->
 
 A new question goes out [every Sunday](https://sameerkinger.com/loud-letter/?utm_source=github&utm_medium=social&utm_campaign=profile).
