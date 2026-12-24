@@ -41,11 +41,11 @@ Reading now: *The Checklist Manifesto* by Atul Gawande, from [The Shelf](https:/
 Latest writing:
 
 <!-- POSTS:START -->
+- [“I don’t know” is fine. “I can’t” isn’t.](https://sameerkinger.com/lead-loud/saying-i-dont-know-as-a-leader/?utm_source=github&utm_medium=social&utm_campaign=profile) · 24 Dec 2026
+- [I’d have gone to the AI agents’ wedding. Then I’d have asked about the tests.](https://sameerkinger.com/stay-curious/ai-agents-wedding-chip-failing-tests/?utm_source=github&utm_medium=social&utm_campaign=profile) · 24 Dec 2026
 - [How to learn a new skill in 20 minutes a day](https://sameerkinger.com/stay-curious/learn-new-skill-20-minutes-a-day/?utm_source=github&utm_medium=social&utm_campaign=profile) · 23 Dec 2026
 - [The restaurant test: what a meal can tell you about someone you might hire](https://sameerkinger.com/lead-loud/restaurant-test-hiring/?utm_source=github&utm_medium=social&utm_campaign=profile) · 19 Dec 2026
 - [Who do you actually want on your team?](https://sameerkinger.com/lead-loud/team-you-want-to-work-with/?utm_source=github&utm_medium=social&utm_campaign=profile) · 18 Dec 2026
-- [Writing in public taught me what to keep to myself](https://sameerkinger.com/think-different/writing-in-public-what-to-keep/?utm_source=github&utm_medium=social&utm_campaign=profile) · 16 Dec 2026
-- [Managing former peers: leading people who used to be your friends](https://sameerkinger.com/lead-loud/managing-former-peers/?utm_source=github&utm_medium=social&utm_campaign=profile) · 14 Dec 2026
 <!-- POSTS:END -->
 
 A new question goes out [every Sunday](https://sameerkinger.com/loud-letter/?utm_source=github&utm_medium=social&utm_campaign=profile).
